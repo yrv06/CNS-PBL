@@ -1,0 +1,78 @@
+# ==============================================================================
+# Git Ignore - TLS Traffic Analyzer
+# ==============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux / Editor Backups
+*~
+*.swp
+*.swo
+
+# IDE & Editor Settings
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Build & Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & Runtime Output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Matplotlib & Local Caches
+.matplotlib/
+/tmp/matplotlib/
+
+# Local Generated Reports (keep sample pcaps, ignore exported report pdfs)
+samples/test_report.pdf
+*.pdf
+!docs/*.pdf
+
+# Sensitive Keys (SSLKEYLOGFILE)
+*sslkeylog*.txt
+*keylog*.txt
+*.key
+*.pem
+*.pfx
+*.p12
